@@ -1,0 +1,34 @@
+# build outputs
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+*.a
+Module.symvers
+modules.order
+.tmp_versions/
+build/
+
+# images and kernels
+*.img
+*.iso
+*.cpio
+*.cpio.gz
+bzImage
+vmlinux
+
+# kernel source tree if cloned inside this folder
+/linux/
+
+# private reference copies (the private library repo is cloned here)
+references/local/*
+!references/local/.gitkeep
+
+# safety net: no PDFs anywhere except the shared references folder
+*.pdf
+!references/shared/*.pdf
+
+# misc
+__pycache__/
+*.swp
